@@ -30,6 +30,20 @@ NetPulse compiles to a **single ~3.7 MB standalone `.exe`** with zero external r
 
 ---
 
+## Screenshots
+
+### Main Window (ETW Active, IP Ownership, Ping Graph & Tracert)
+<p align="center">
+  <img src="assets/screenshot-main.jpg" alt="NetPulse main window screenshot" width="900" />
+</p>
+
+### Mini Overlay (Always-on-Top Mode for Gaming)
+<p align="center">
+  <img src="assets/screenshot-overlay.png" alt="NetPulse Mini Overlay screenshot" width="380" />
+</p>
+
+---
+
 ## Features
 
 - **Active Internet Interface Detection**
